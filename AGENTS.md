@@ -1,4 +1,4 @@
-# eri (எரி)
+# eri 
 
 Tagline: **Burning intelligence into silicon.**
 
