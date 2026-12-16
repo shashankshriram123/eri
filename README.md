@@ -1,4 +1,4 @@
-# eri (எரி)
+# eri
 
 **Burning intelligence into silicon.**
 
