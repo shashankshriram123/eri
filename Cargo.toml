@@ -1,0 +1,8 @@
+[package]
+name = "eri"
+version = "0.1.0"
+edition = "2024"
+description = "A hardware-aware optimizing compiler for fixed low-bit neural networks"
+
+[dependencies]
+rand = "0.10.5"
